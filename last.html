@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 未來科技論壇 | Future Tech Forum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans TC', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">FTF 2026</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-500 transition">首頁</a>
+                <a href="#agenda" class="hover:text-blue-500 transition">議程</a>
+                <a href="#speakers" class="hover:text-blue-500 transition">講師</a>
+                <a href="#info" class="hover:text-blue-500 transition">資訊</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">立即報名</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">2026 未來科技論壇</h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200">探索 AI、量子計算與永續發展的交界點</p>
+            <a href="#agenda" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full text-lg font-bold transition transform hover:scale-105 inline-block">
+                查看議程
+            </a>
+        </div>
+    </section>
+
+    <section id="agenda" class="py-20 max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-right">活動議程</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-500" data-aos="flip-left" data-aos-delay="100">
+                <span class="text-blue-600 font-bold">09:00 - 10:30</span>
+                <h3 class="text-xl font-bold mt-2">開幕演講：通用 AI 的未來</h3>
+                <p class="text-gray-600 mt-4">探討 2026 年 AI 如何深度融入我們的日常生活與工作決策。</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-purple-500" data-aos="flip-left" data-aos-delay="200">
+                <span class="text-purple-600 font-bold">11:00 - 12:30</span>
+                <h3 class="text-xl font-bold mt-2">量子計算與加密安全</h3>
+                <p class="text-gray-600 mt-4">後量子時代的網路安全新標準，企業應如何提前布局防禦。</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500" data-aos="flip-left" data-aos-delay="300">
+                <span class="text-green-600 font-bold">14:00 - 16:00</span>
+                <h3 class="text-xl font-bold mt-2">永續科技論壇</h3>
+                <p class="text-gray-600 mt-4">利用科技手段達成 2050 淨零碳排，從硬體優化到演算法節能。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="speakers" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12" data-aos="fade-up">重量級講師</h2>
+            <div class="flex flex-wrap justify-center gap-12">
+                <div class="w-64 group" data-aos="zoom-in">
+                    <div class="overflow-hidden rounded-full w-48 h-48 mx-auto mb-4 border-4 border-white shadow-xl">
+                        <img src="https://i.pravatar.cc/300?img=11" alt="Speaker" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    </div>
+                    <h4 class="text-xl font-bold">Dr. Sarah Chen</h4>
+                    <p class="text-blue-600">AI 首席科學家</p>
+                </div>
+                <div class="w-64 group" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="overflow-hidden rounded-full w-48 h-48 mx-auto mb-4 border-4 border-white shadow-xl">
+                        <img src="https://i.pravatar.cc/300?img=12" alt="Speaker" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    </div>
+                    <h4 class="text-xl font-bold">James Wilson</h4>
+                    <p class="text-blue-600">量子實驗室負責人</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="info" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-3xl font-bold mb-6">活動資訊</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="font-bold w-24">交通方式：</span>
+                        <span class="text-gray-600">台北南港展覽館 2 館，捷運南港展覽館站 1 號出口。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="font-bold w-24">地理位置：</span>
+                        <span class="text-gray-600">台北市南港區經貿二路 2 號。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="font-bold w-24">住宿優惠：</span>
+                        <span class="text-gray-600">憑論壇門票預訂「科技大飯店」享 85 折優惠。</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="h-64 bg-gray-300 rounded-xl overflow-hidden shadow-inner" data-aos="fade-left">
+                <div class="w-full h-full flex items-center justify-center text-gray-500 bg-gray-200">
+                    [ 地圖區塊 - 台北南港展覽館 ]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-2xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8" data-aos="zoom-in">立即報名與聯絡我們</h2>
+            <form class="space-y-4" data-aos="fade-up">
+                <input type="text" placeholder="姓名" class="w-full px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                <input type="email" placeholder="電子郵件" class="w-full px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                <textarea placeholder="您的提問或備註" rows="4" class="w-full px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-300"></textarea>
+                <button class="w-full bg-white text-blue-600 font-bold py-3 rounded-lg hover:bg-gray-100 transition">提交資訊</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 bg-gray-900 text-gray-400 text-center text-sm">
+        <p>© 2026 Future Tech Forum. All Rights Reserved.</p>
+        <p class="mt-2">Designed for your rapid launch.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // 初始化動畫效果
+        AOS.init({
+            duration: 800,
+            once: false,
+            mirror: true
+        });
+    </script>
+</body>
+</html>
